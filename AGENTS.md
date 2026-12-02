@@ -73,5 +73,6 @@ This fork contains a GameCube Serial Port 2 microSD adapter PCB design and manuf
 - Preserve upstream attribution and design credit; submit broadly useful layout/electrical improvements back to the originating project when appropriate.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `citrus3000psi/SD2SP2`.
 
 Verify the actual parent/reference design. Track connector, microSD and fabrication datasheet revisions; preserve the board's verified 1.2 mm/ENIG requirements unless new source evidence supersedes them.
